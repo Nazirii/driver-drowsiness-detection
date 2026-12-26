@@ -1,6 +1,6 @@
 # Driver Drowsiness Detection
 
-Classifies a short video clip of a driver's face as drowsy or not drowsy.
+Classifies a short video clip of a driver's face as drowsy or not drowsy. Built for the Data Slayer data science competition.
 
 ![Illustration of the four kinds of clips: focus, talking, yawning, microsleep](docs/images/drowsy.jpg)
 
